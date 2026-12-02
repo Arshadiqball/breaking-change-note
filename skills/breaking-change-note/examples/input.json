@@ -1,0 +1,5 @@
+{
+  "breaking": false,
+  "note": "This change is compatible with existing clients.",
+  "migration": "No caller change."
+}
